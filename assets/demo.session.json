@@ -1,0 +1,20 @@
+{
+  "title": "awesome-context-engineering",
+  "cols": 78,
+  "prompt": "? ",
+  "prompt_color": "y",
+  "blocks": [
+    {
+      "cmd": "why does my agent get dumber in long sessions",
+      "out": "  <c>Context rot</c>          <d>stale rules and dead tool output pile up</d>\n  <c>Lost in the middle</c>   <d>facts in the centre get attended to least</d>\n  <c>Instruction dilution</c> <d>every added rule weakens all the others</d>\n  <c>Over-summarisation</c>   <d>compaction drops load-bearing constraints</d>"
+    },
+    {
+      "cmd": "what actually goes in the context window",
+      "out": "  <c>Stable prefix first</c>  <d>system prompt, tools, static docs, for cache hits</d>\n  <c>Retrieved chunks</c>     <d>precision beats recall past the first few</d>\n  <c>Tool results</c>         <d>trimmed by your code, never by the model</d>\n  <c>Structured state</c>     <d>goal, decisions, open questions, files touched</d>"
+    },
+    {
+      "cmd": "how do I measure if retrieval is working",
+      "out": "  <c>Split the scores</c>     <d>a retrieval miss looks just like a reasoning miss</d>\n  <c>Ragas</c>                <d>faithfulness and context precision for RAG</d>\n  <c>RULER, LongBench</c>     <d>long-context past single-needle tests</d>\n  <c>MTEB, BEIR</c>           <d>pick the embedding model on your own data</d>"
+    }
+  ]
+}

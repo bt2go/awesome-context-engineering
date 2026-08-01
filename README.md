@@ -1,6 +1,16 @@
 # awesome-context-engineering
 
-A curated list of everything that decides what actually goes into the model's context window, for people shipping LLM systems.
+**Everything that decides what actually goes into the model's context window.**
+
+<p align="center">
+  <img src="assets/demo.gif" alt="awesome-context-engineering demo" width="780">
+</p>
+
+## Start here
+
+- [Failure modes](#failure-modes) - why a long session gets worse, and what to do about it.
+- [Retrieval](#retrieval) - chunking, hybrid search, reranking, and the infrastructure under them.
+- [Evaluation and benchmarks](#evaluation-and-benchmarks) - how to tell whether any of it is working.
 
 Most "prompt engineering" advice stops at wording. The problems that break production systems are further upstream: which documents got retrieved, what got summarised away three turns ago, how many tool results are still sitting in the window, and whether the one relevant fact is buried in the middle where attention is weakest. This list collects the research, tools and hard rules for that layer.
 
