@@ -93,6 +93,7 @@ Context engineering is the discipline of deciding, for every model call, exactly
 - **Write policy is the hard part** - Deciding what is worth remembering is a harder problem than storing or retrieving it. Prefer explicit, few, curated memories over automatic capture of everything.
 - [MemGPT / Letta](https://github.com/letta-ai/letta) - Treats the context window like virtual memory with paging between tiers.
 - [Generative Agents](https://arxiv.org/abs/2304.03442) - Memory stream with recency, importance and relevance scoring, the reference design many memory systems copy.
+- [MixUA](https://arxiv.org/abs/2611.10439) - Distills trajectories into lessons and scopes each to a user, agent, pair, or everyone.
 - [Model Context Protocol](https://modelcontextprotocol.io/) - Open protocol for connecting models to external tools and data sources, so context can come from live systems instead of a snapshot.
 
 ## Tool result management
